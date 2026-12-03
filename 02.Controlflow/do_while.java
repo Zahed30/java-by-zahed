@@ -12,15 +12,15 @@ public class do_while {
         
         //example 2
         //sum number of 1 to 100
-        int sum =0,i=1;
+        int sum =0,j=1;
         do{
-            sum +=i;
-            i++;
-        }while(i<=100);
+            sum +=j;
+            j++;
+        }while(j<=100);
         System.out.println("sum ="+sum);
 
-    Example 3
-    A program that asks for a password, and it should ask at least once, and repeat if the password is wrong:
+   // Example 3
+    //A program that asks for a password, and it should ask at least once, and repeat if the password is wrong:
         Scanner sc = new Scanner(System.in);
         String password;
 
